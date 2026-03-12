@@ -6,6 +6,21 @@ This project is built **without using frameworks like Flask or Django**. It uses
 
 ---
 
+note: After click live demo please refresh page 3-4 time for load the website.
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-green)](https://pythagorean-checker.onrender.com)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/DS-Popeye/Pythagorean_Checker)
+
+---
+
+# Live Demo
+
+You can try the application here:
+
+https://pythagorean-checker.onrender.com
+
+---
+
 # Features
 
 - Simple login system
@@ -14,15 +29,17 @@ This project is built **without using frameworks like Flask or Django**. It uses
 - Pythagorean theorem checker
 - Modern UI using **Tailwind CSS**
 - Implemented using pure Python and JavaScript
+- Built using Python's built-in **http.server** module
 
 ---
 
 # Project Structure
 
 ```
-project-folder
+Pythagorean_Checker
 │
 ├── Pythagorean.py     # Main Python server
+├── requirements.txt   # Deployment dependency file
 └── README.md          # Project documentation
 ```
 
@@ -109,18 +126,18 @@ Therefore, these numbers form a **Pythagorean triple**.
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/your-repository-name.git
+git clone https://github.com/DS-Popeye/Pythagorean_Checker.git
 ```
 
 Navigate to the project folder:
 
 ```bash
-cd your-repository-name
+cd Pythagorean_Checker
 ```
 
 ---
 
-# Running the Application
+# Running the Application Locally
 
 Run the Python server:
 
@@ -138,12 +155,28 @@ Open this URL in your web browser.
 
 ---
 
+# Deployment
+
+This application is deployed using **Render** and connected directly to **GitHub** for automatic deployment.
+
+Deployment platform:
+
+Render
+
+Live application:
+
+https://pythagorean-checker.onrender.com
+
+---
+
 # Technologies Used
 
 - Python
 - http.server module
 - JavaScript (Fetch API)
 - Tailwind CSS
+- Render (Cloud Deployment)
+- GitHub (Version Control)
 
 ---
 
@@ -212,13 +245,14 @@ This project demonstrates:
 
 - Building a web server using pure Python
 - Handling HTTP GET and POST requests
-- Using JSON APIs
+- Creating REST-style API endpoints
 - Connecting frontend and backend without frameworks
+- Deploying Python applications to the cloud
 
 ---
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-green)](https://pythagorean-checker.onrender.com/)
-
 # Author
 
-MD RABIUL AWAL SHUVO
+**MD RABIUL AWAL SHUVO**
+
+GitHub: https://github.com/DS-Popeye
