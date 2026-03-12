@@ -36,6 +36,7 @@ HTML_PAGE = """
 <body class="bg-gray-100 flex items-center justify-center min-h-screen">
 
   <div id="mainBox" class="w-full max-w-md bg-white shadow-lg rounded-2xl p-8 border border-gray-200">
+      <p class="text-center mt-4 font-small">&copy MD RABIUL AWAL SHUVO</p>
     <h2 class="text-2xl font-bold text-center text-gray-800">Login</h2>
     <p class="text-sm text-center text-gray-500 mb-4">Enter your username and password</p>
 
