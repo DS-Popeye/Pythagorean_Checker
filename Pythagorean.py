@@ -1,8 +1,9 @@
+import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 
-HOST = "127.0.0.1"
-PORT = 8000
+HOST = "0.0.0.0"
+PORT = int(os.environ.get("PORT", 8000))
 
 # Function to check username
 def check_username(username):
