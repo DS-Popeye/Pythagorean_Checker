@@ -217,6 +217,8 @@ This project demonstrates:
 
 ---
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-green)](https://pythagorean-checker.onrender.com/)
+
 # Author
 
 MD RABIUL AWAL SHUVO
